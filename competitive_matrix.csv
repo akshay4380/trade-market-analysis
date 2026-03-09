@@ -1,0 +1,12 @@
+entity,market_share_pct,composite_score,rank
+Competitor_A,18.2,58.7,4
+Competitor_B,15.6,64.3,2
+Competitor_C,12.4,67.6,1
+Competitor_D,10.1,62.8,3
+Competitor_E,8.7,44.3,6
+Competitor_F,7.3,44.6,5
+Competitor_G,6.2,31.4,11
+Competitor_H,5.8,35.9,9
+Competitor_I,4.9,43.5,7
+Competitor_J,3.2,37.6,8
+TARGET_ENTITY,7.6,32.3,10
